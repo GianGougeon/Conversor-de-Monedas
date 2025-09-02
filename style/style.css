@@ -1,0 +1,22 @@
+/* Estilos personalizados para el conversor de monedas */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Transiciones suaves para las pestañas */
+  button {
+    transition: all 0.3s ease;
+  }
+  
+  /* Mejoras de accesibilidad para inputs */
+  input:focus {
+    outline: none;
+  }
+  
+  /* Estilos responsivos adicionales */
+  @media (max-width: 480px) {
+    .flex.w-full.max-w-md {
+      margin-left: 8px;
+      margin-right: 8px;
+    }
+  }
